@@ -1,0 +1,20 @@
+# dependencies & builds
+node_modules/
+pnpm-lock.yaml
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# env
+.env*
+.vercel
+
+# bahan referensi dan catatan kerja, hanya di komputer lokal
+scrape/
+.impeccable/
+PRODUCT.md
+
+# os
+.DS_Store
+Thumbs.db
